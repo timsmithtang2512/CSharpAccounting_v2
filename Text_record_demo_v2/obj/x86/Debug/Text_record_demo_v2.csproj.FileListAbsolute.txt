@@ -1,0 +1,4 @@
+D:\Vs2010_CSharp\Text_record_demo_v2\Text_record_demo_v2\bin\Debug\Text_record_demo_v2.exe
+D:\Vs2010_CSharp\Text_record_demo_v2\Text_record_demo_v2\bin\Debug\Text_record_demo_v2.pdb
+D:\Vs2010_CSharp\Text_record_demo_v2\Text_record_demo_v2\obj\x86\Debug\Text_record_demo_v2.exe
+D:\Vs2010_CSharp\Text_record_demo_v2\Text_record_demo_v2\obj\x86\Debug\Text_record_demo_v2.pdb
